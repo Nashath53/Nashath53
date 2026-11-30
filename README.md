@@ -38,11 +38,8 @@
 
 <br clear="both">
 
-- 🔭 I’m currently working on [Ella-Pass](https://nashath53.github.io/Ella-pass-tourism-platform/)
 
 - 🌱 I’m currently learning **React.js,Node.js,Advanced JavaScript,REST API and Git and collaborative developments**
-
-- 🤝 I’m looking for help with [Ella-Pass]((https://github.com/Nashath53/Ella-pass-tourism-platform))
 
 - 👨‍💻 All of my projects are available at [Nashath.dev-portfolio](https://nashath-portfolio.pages.dev/)
 
